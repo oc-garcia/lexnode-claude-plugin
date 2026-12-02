@@ -1,6 +1,6 @@
 ---
 name: pesquisar-jurisprudencia
-description: Pesquisa jurisprudência no acervo LexNode, lê as decisões encontradas e confere precedentes qualificados do STJ pertinentes à questão apresentada.
+description: Pesquisa jurisprudência no acervo do LexNode, lê o teor das decisões antes de citá-las e confere precedentes qualificados do STJ, como temas repetitivos e suas teses. Use quando o usuário pedir julgados, acórdãos, ementas, entendimento de tribunal ou a situação de um tema repetitivo sobre uma questão jurídica; não cria acompanhamento.
 ---
 
 Use este fluxo para uma pesquisa jurídica delimitada por questão, matéria e,
@@ -10,6 +10,9 @@ obtenha esse recorte antes de iniciar a busca.
 1. Use `pesquisar_jurisprudencia` com a questão e os filtros pertinentes. A
    descrição da ferramenta informa cobertura e custo. A pesquisa é gravada para
    reabertura, portanto não equivale a uma leitura sem alteração de estado.
+   Para recortar por tribunal, use a sigla como `listar_tribunais` a informa:
+   a pesquisa não confere a sigla, e uma sigla adivinhada volta sem acertos
+   ou como falha, sem aviso de grafia errada.
 2. Preserve o `searchId`. Para continuar a mesma pesquisa use
    `reabrir_pesquisa_jurisprudencia` e os parâmetros retornados; não refaça a busca
    paga apenas para recuperar a próxima página. Recorte vazio significa ausência

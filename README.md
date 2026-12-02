@@ -5,12 +5,13 @@ pesquise jurisprudência com precedentes qualificados do STJ pela sua conta LexN
 O pacote oferece cinco fluxos:
 
 - `consultar-processo`: ler o que o acervo já guarda de um processo, atualizar a
-  consulta quando pedido ou retomar uma consulta anterior;
+  consulta quando pedido, retomar uma consulta anterior ou fazer a busca no
+  diário pelo número, que tem custo;
 - `pesquisar-jurisprudencia`: pesquisar decisões e conferir precedentes do STJ;
 - `acompanhar-carteira`: criar e gerenciar acompanhamentos por processo, OAB,
   nome de parte, termo ou CNPJ, somente quando você pedir;
-- `conferir-novidades`: ler o que chegou dos acompanhamentos, com o conteúdo
-  completo de cada achado;
+- `conferir-novidades`: ler o que chegou dos acompanhamentos e abrir o teor
+  disponível dos achados que você quiser analisar;
 - `consultar-calendario`: consultar o calendário forense como referência.
 
 Ative o plugin quando quiser usá-lo e autorize a conexão com sua conta. A conexão
@@ -42,14 +43,16 @@ Informe o número do processo e o tribunal, ou o identificador de uma consulta
 anterior. A leitura do acervo entrega o que já está disponível, com a data de cada
 informação, sem pedir atualização; a atualização é uma consulta própria, que pode
 continuar em segundo plano. O limite de tentativas não é uma previsão de entrega.
-As publicações incluídas são as já disponíveis no acervo. Ler ou consultar não
-busca novamente o diário nem inicia acompanhamento contínuo. As continuações
+As publicações incluídas são as já disponíveis no acervo. Ler ou consultar o
+processo não busca novamente o diário nem inicia acompanhamento contínuo; a
+busca no diário pelo número é uma chamada à parte, com custo. As continuações
 permitem acessar o conteúdo completo.
 
 Acompanhamentos só são criados quando você pede, com o alvo confirmado, e ocupam
 vagas do plano; o acompanhamento de um processo pode incluir também as publicações
-do número, ocupando uma vaga a mais de monitores de tema. A leitura das novidades sem filtros
-marca os eventos entregues como lidos para essa conexão.
+do número, ocupando uma vaga de diário a mais, no limite de monitores de tema do
+plano. A leitura das novidades sem filtros marca os eventos entregues como lidos
+para essa conexão.
 
 Na pesquisa jurídica, informe a questão, a matéria e eventuais limites de tribunal
 ou período. Leia as decisões encontradas e confira as referências na fonte
