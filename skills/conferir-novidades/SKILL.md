@@ -13,7 +13,10 @@ encontraram. Se o pedido nomear um processo, uma OAB, um nome ou um CNPJ,
 confira em `listar_monitores` se a conta o acompanha. Para o que saiu no diário
 sobre um alvo sem acompanhamento, ou num período que o acompanhamento não
 cobriu, diga isso e ofereça a busca no diário (`buscar_publicacoes`), com o
-custo declarado.
+custo declarado. Se a busca por nome de parte passar pela Justiça do Trabalho,
+repasse a regra de marca de pessoa jurídica que a resposta declarar; nome sem
+essa marca, recortado a um TRT ou ao TST, volta vazio e sem cobrança, e isso
+não é falha transitória nem ausência de publicações fora dessa regra.
 
 1. Antes da primeira chamada, deixe claro que `novidades` sem filtros entrega o
    que chegou desde a última leitura desta conexão e avança o marcador: os
@@ -35,7 +38,12 @@ custo declarado.
    garantia, e só é feita com pedido do usuário. Se ela o localizar, confira
    que a `publicationKey` é a mesma. Para o andamento de um processo citado, use
    `ler_acervo_processual` para o que o acervo já guarda, ou `consultar_processo`
-   quando o usuário pedir atualização. Uma consulta em segundo plano concluída é
+   quando o usuário pedir atualização. Se essa atualização não entregar, a
+   resposta pode já trazer a primeira página do acervo, sem custo nesta chamada;
+   o restante, e a página que não veio, saem por `ler_acervo_processual`, e o
+   diário pelo número, por `buscar_publicacoes`. Apresente a data do índice da
+   fonte quando a resposta a trouxer: o que o tribunal registrou depois pode
+   ainda não ter chegado à fonte. Uma consulta em segundo plano concluída é
    lida por `acompanhar_consulta`, sem nova cobrança.
 4. Apresente cada achado com sua data própria: data do ato, data da publicação e
    data em que o acompanhamento o encontrou não são a mesma coisa. Um achado

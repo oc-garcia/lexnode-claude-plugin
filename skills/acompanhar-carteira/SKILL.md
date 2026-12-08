@@ -14,8 +14,9 @@ vigílias existem. Vigília pausada, de CNPJ ou de termo não conta como
 cobertura, e a conferência conta só as vigílias do projeto desta credencial.
 Ao apresentar, diga "sem vigília de nome de parte", e não "sem
 acompanhamento": o nome pode ter vigília de CNPJ, de termo ou em outro
-projeto. O retorno é uma amostra de correspondências textuais, não uma lista
-comprovada de empresas do grupo. Nome parecido, participantes do mesmo ato e
+projeto. Na Justiça do Trabalho, a amostra segue a regra de marca de pessoa
+jurídica que a resposta declarar. O retorno é uma amostra de correspondências
+textuais, não uma lista comprovada de empresas do grupo. Nome parecido, participantes do mesmo ato e
 advogado em comum não demonstram identidade ou grupo econômico. A amostra
 examina só a primeira página de publicações da janela: um nome que não apareceu
 nela pode existir e estar sem acompanhamento. Não transforme sugestões em
@@ -40,7 +41,14 @@ alvo exatos; um cadastro errado ocupa vaga do plano e pode não encontrar nada.
      `oabState` como seccional válida. A validação de formato não confirma que a
      inscrição existe ou está ativa;
    - nome de parte: `criar_monitor_de_parte`, com `partyName`. Para empresa, use
-     a razão social completa;
+     a razão social completa. Na Justiça do Trabalho (TRT e TST), o nome de
+     parte só casa quando o diário o publica com marca de pessoa jurídica
+     (LTDA, S.A., EIRELI e afins). Ficam fora o nome de pessoa natural,
+     inclusive o de empresário individual, e o de empresa sem a marca. A busca
+     ou a vigília recortada a um TRT ou ao TST exige a marca também no nome
+     informado; sem ela, a criação do acompanhamento é recusada. Não troque o
+     tipo de acompanhamento para contornar essa recusa. Quando a confirmação ou
+     a conferência trouxer essa regra, repasse-a ao usuário;
    - expressão livre: `criar_monitor_de_termo`, com `term`;
    - CNPJ citado no teor: `criar_monitor_de_documento`, com `partyDocument` e,
      quando pedido, `includeBranches`.
