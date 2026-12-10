@@ -1,7 +1,43 @@
 ---
 name: acompanhar-carteira
-description: Cria e gerencia acompanhamentos do LexNode por processo, OAB, nome de parte, CNPJ ou termo, e confere numa amostra, a partir do nome comum de uma família de empresas, quantos nomes correspondentes já têm vigília de nome de parte e quais estão sem ela. Use quando o usuário pedir para acompanhar, monitorar ou ser avisado sobre um processo, uma OAB, uma parte, um CNPJ ou um termo, para listar, pausar, retomar ou excluir acompanhamentos, ou para conferir quais razões sociais parecidas estão sem acompanhamento por nome de parte; só cria ou altera com pedido explícito e alvo confirmado.
+description: Mostra como estão os processos que a conta acompanha, pelo que o acervo do LexNode guarda e pelo que saiu no diário, e cria e gerencia acompanhamentos por processo, OAB, nome de parte, CNPJ ou termo; também confere numa amostra, a partir do nome comum de uma família de empresas, quantos nomes correspondentes já têm vigília de nome de parte e quais estão sem ela. Use quando o usuário pedir para ver, pesquisar ou saber como estão os seus processos ou os acompanhados, para acompanhar, monitorar ou ser avisado sobre um processo, uma OAB, uma parte, um CNPJ ou um termo, para listar, pausar, retomar ou excluir acompanhamentos, ou para conferir quais razões sociais parecidas estão sem acompanhamento por nome de parte; só cria ou altera com pedido explícito e alvo confirmado.
 ---
+
+Quando o usuário pedir para ver, pesquisar ou saber como estão os seus
+processos, responda pelo que aconteceu em cada processo, e não pelo estado dos
+acompanhamentos.
+
+1. Liste os acompanhamentos de processo com `listar_monitores` e
+   `type: "PROCESS"`, seguindo o `cursor` até o fim. A lista diz quais processos
+   a conta acompanha; o estado de cada acompanhamento não diz como o processo
+   está.
+2. Para cada processo, leia o que o acervo já guarda com
+   `ler_acervo_processual`, pelo número e pelo tribunal, e busque o que saiu no
+   diário pelo número com `buscar_publicacoes`, com `processNumber` e `de` na
+   data do último ato que o acervo guarda (sem ato guardado, uma janela recente
+   de alguns meses). As duas leituras não dependem da fonte processual externa:
+   respondem mesmo quando ela está lenta, recusa a consulta ou ainda não traz o
+   número. O pedido de ver os processos já autoriza essas leituras, com o custo
+   que cada ferramenta declara; quando a lista for grande, diga antes o custo
+   estimado e confirme.
+3. Apresente processo por processo, começando pelo que pede ação: intimação,
+   abertura de prazo, vista, decisão ou acórdão, cada um com a data do ato e a
+   data de disponibilização no diário. Depois, o último movimento guardado, com
+   a data dele, e a data até quando o índice da fonte está lido para o tribunal,
+   quando a resposta a trouxer. Publicação do diário não vira movimento do
+   processo, e a data no diário, sozinha, não fixa o início de um prazo.
+4. O estado do acompanhamento vem no fim, numa linha. Falha ao ler a fonte
+   processual externa, ou número que ainda não aparece nela, diz respeito a essa
+   leitura, e não ao processo, e não impede o acervo nem o diário. Não atribua a
+   falha ao sistema do tribunal e não recomende conferir o tribunal como
+   primeira resposta quando o acervo ou o diário trouxeram o andamento.
+5. Um acompanhamento de processo que vem sem `diary` na lista não vigia as
+   publicações do número. Diga isso e ofereça ligá-las com
+   `configurar_publicacoes_do_monitor`, que ocupa uma vaga de diário. Ligue só
+   com o sim do usuário.
+
+Silêncio do acervo e do diário não prova que nada aconteceu: o ato pode ter
+seguido por outro canal ou ainda não ter sido publicado.
 
 Use este fluxo para conferir, a partir do nome comum de uma família de
 empresas, quantos nomes correspondentes já têm vigília de nome de parte e quais

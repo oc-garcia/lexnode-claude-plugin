@@ -6,7 +6,9 @@ description: Mostra as novidades dos acompanhamentos do LexNode, como publicaç�
 Use este fluxo quando o usuário pedir as novidades, os avisos ou o que chegou dos
 seus acompanhamentos. Não consulte novidades em sequência nem por iniciativa
 própria: os acompanhamentos rodam no servidor, e repetir a chamada não acelera
-nada.
+nada. Se o usuário quiser saber como estão os seus processos, e não só o que
+chegou de aviso, leia o acervo e o diário de cada um (`ler_acervo_processual` e
+`buscar_publicacoes` pelo número).
 
 Quanto a publicações, `novidades` só traz o que os acompanhamentos da conta
 encontraram. Se o pedido nomear um processo, uma OAB, um nome ou um CNPJ,

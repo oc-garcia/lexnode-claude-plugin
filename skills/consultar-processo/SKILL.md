@@ -7,6 +7,15 @@ Use este fluxo quando o pedido for ler, atualizar ou retomar um processo pela
 conexão LexNode. Ele precisa do número CNJ e do tribunal, ou do identificador da
 consulta anterior. Se faltar essa identificação, obtenha-a antes de consultar.
 
+Para saber como está um processo, comece pelo acervo e pelo diário: leia o que
+o acervo já guarda (`ler_acervo_processual`) e busque o que saiu no diário pelo
+número (`buscar_publicacoes`), com o custo que cada ferramenta declara. Os dois
+respondem com o que já foi registrado e publicado, sem depender da fonte
+processual externa. A atualização pela fonte (`consultar_processo`) vem depois,
+quando o usuário a pedir. O estado de um acompanhamento do processo, como uma
+falha na leitura da fonte ou o número que ainda não aparece nela, não é o
+estado do processo e não substitui essas leituras.
+
 1. Escolha a leitura pelo pedido. Para ver o que o acervo já guarda, sem pedir
    atualização, use `ler_acervo_processual` com `processNumber` e
    `tribunalAlias`. Ela reúne ficha, movimentos e publicações disponíveis, não

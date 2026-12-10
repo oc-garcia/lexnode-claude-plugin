@@ -9,8 +9,10 @@ O pacote oferece cinco fluxos:
   diário pelo número, que tem custo. Quando a atualização não entrega, a
   resposta pode trazer a primeira página do acervo, sem custo nesta chamada;
 - `pesquisar-jurisprudencia`: pesquisar decisões e conferir precedentes do STJ;
-- `acompanhar-carteira`: criar e gerenciar acompanhamentos por processo, OAB,
-  nome de parte, termo ou CNPJ, somente quando você pedir. Na Justiça do
+- `acompanhar-carteira`: mostrar como estão os processos acompanhados, pelo que
+  o acervo guarda e pelo que saiu no diário de cada um, e criar e gerenciar
+  acompanhamentos por processo, OAB, nome de parte, termo ou CNPJ, somente
+  quando você pedir. Na Justiça do
   Trabalho, o nome de parte só casa quando o diário o publica com marca de
   pessoa jurídica;
 - `conferir-novidades`: ler o que chegou dos acompanhamentos e abrir o teor
@@ -57,6 +59,12 @@ as já disponíveis no acervo. Ler ou consultar o processo não busca novamente 
 diário nem inicia acompanhamento contínuo; a busca no diário pelo número é uma
 chamada à parte, com custo, e também serve quando a leitura do processo não
 entrega. As continuações permitem acessar o conteúdo completo.
+
+Quando você pede para ver como estão os seus processos, o fluxo lê o acervo e
+busca o diário pelo número de cada processo acompanhado, com o custo de cada
+leitura, e começa pelo que pede ação, como intimações e prazos abertos. O estado
+de um acompanhamento, como uma falha ao ler a fonte processual externa, é
+informado à parte e não substitui essas leituras.
 
 Acompanhamentos só são criados quando você pede, com o alvo confirmado, e ocupam
 vagas do plano; o acompanhamento de um processo pode incluir também as publicações
