@@ -6,15 +6,10 @@ O pacote oferece cinco fluxos:
 
 - `consultar-processo`: ler o que o acervo já guarda de um processo, atualizar a
   consulta quando pedido, retomar uma consulta anterior ou fazer a busca no
-  diário pelo número, que tem custo. Quando a atualização não entrega, a
-  resposta pode trazer a primeira página do acervo, sem custo nesta chamada;
+  diário pelo número, que tem custo;
 - `pesquisar-jurisprudencia`: pesquisar decisões e conferir precedentes do STJ;
-- `acompanhar-carteira`: mostrar como estão os processos acompanhados, pelo que
-  o acervo guarda e pelo que saiu no diário de cada um, e criar e gerenciar
-  acompanhamentos por processo, OAB, nome de parte, termo ou CNPJ, somente
-  quando você pedir. Na Justiça do
-  Trabalho, o nome de parte só casa quando o diário o publica com marca de
-  pessoa jurídica;
+- `acompanhar-carteira`: criar e gerenciar acompanhamentos por processo, OAB,
+  nome de parte, termo ou CNPJ, somente quando você pedir;
 - `conferir-novidades`: ler o que chegou dos acompanhamentos e abrir o teor
   disponível dos achados que você quiser analisar;
 - `consultar-calendario`: consultar o calendário forense como referência.
@@ -48,23 +43,10 @@ Informe o número do processo e o tribunal, ou o identificador de uma consulta
 anterior. A leitura do acervo entrega o que já está disponível, com a data de cada
 informação, sem pedir atualização; a atualização é uma consulta própria, que pode
 continuar em segundo plano. O limite de tentativas não é uma previsão de entrega.
-Quando a leitura não entrega o processo, a resposta pode incluir, sem custo
-nesta chamada, a primeira página do que o acervo já guarda, com a data de cada
-informação e sem as continuações. Na ficha, essa página não traz os movimentos.
-O restante sai pela leitura do acervo, com o custo dela. A leitura informa até
-quando o índice da fonte está lido para o tribunal; o que o tribunal registrou
-depois pode ainda não ter chegado. O número que não aparece nesse índice, para
-a conta, não comprova que o processo não existe. As publicações incluídas são
-as já disponíveis no acervo. Ler ou consultar o processo não busca novamente o
-diário nem inicia acompanhamento contínuo; a busca no diário pelo número é uma
-chamada à parte, com custo, e também serve quando a leitura do processo não
-entrega. As continuações permitem acessar o conteúdo completo.
-
-Quando você pede para ver como estão os seus processos, o fluxo lê o acervo e
-busca o diário pelo número de cada processo acompanhado, com o custo de cada
-leitura, e começa pelo que pede ação, como intimações e prazos abertos. O estado
-de um acompanhamento, como uma falha ao ler a fonte processual externa, é
-informado à parte e não substitui essas leituras.
+As publicações incluídas são as já disponíveis no acervo. Ler ou consultar o
+processo não busca novamente o diário nem inicia acompanhamento contínuo; a
+busca no diário pelo número é uma chamada à parte, com custo. As continuações
+permitem acessar o conteúdo completo.
 
 Acompanhamentos só são criados quando você pede, com o alvo confirmado, e ocupam
 vagas do plano; o acompanhamento de um processo pode incluir também as publicações

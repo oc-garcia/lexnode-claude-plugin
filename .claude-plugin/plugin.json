@@ -1,7 +1,7 @@
 {
   "name": "lexnode",
   "displayName": "LexNode",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "license": "MIT",
   "repository": "https://github.com/oc-garcia/lexnode-claude-plugin",
   "description": "Consulte processos e publicações pela sua conta LexNode, com a primeira página do acervo quando a leitura não entrega, veja como estão os processos acompanhados pelo acervo e pelo diário, acompanhe a carteira, confira novidades e o calendário forense e pesquise jurisprudência com precedentes do STJ.",
