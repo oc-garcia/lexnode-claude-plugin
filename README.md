@@ -22,11 +22,8 @@ consultas nem cria monitores.
 
 ## Instalação no Claude Code
 
-No Claude Code 2.1.275 ou posterior, execute:
-
-```text
-/plugin install lexnode --marketplace oc-garcia/lexnode-claude-plugin
-```
+No Claude Code 2.1.275 ou posterior, adicione este repositório como marketplace e,
+a partir dele, instale o plugin `lexnode`.
 
 O marketplace deste repositório se chama `lexnode-plugins`. Depois de instalar,
 ative `lexnode@lexnode-plugins` no gerenciador de plugins e autorize a conexão
